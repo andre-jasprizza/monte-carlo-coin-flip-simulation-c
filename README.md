@@ -1,6 +1,8 @@
 # Monte Carlo Coin Flip Simulation (C)
 
-This project uses Monte Carlo simulation to estimate probabilities from repeated coin-flip experiments and to demonstrate convergence as the number of trials increases.
+Monte Carlo coin flip simulation written in C that demonstrates
+probability convergence and tests the gambler's fallacy through
+an interactive betting game.
 
 ## What this project demonstrates
 - Simulation-based estimation of probabilities
